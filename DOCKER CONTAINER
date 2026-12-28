@@ -1,0 +1,11 @@
+docker ps                       # Running containers
+docker ps -a                    # All containers (including exited)
+docker run -d --name web -p 8080:80 nginx:alpine
+docker run --rm -it alpine sh   # Ephemeral interactive shell (auto-removes)
+docker start web                # Start stopped container
+docker stop web                 # Graceful SIGTERM (then SIGKILL)
+docker restart web              # Restart container
+docker kill web                 # Immediate SIGKILL
+docker pause web / docker unpause web
+docker rm web                   # Remove stopped container
+docker rm -f web                # Force-remove running container

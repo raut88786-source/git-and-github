@@ -1,0 +1,5 @@
+docker container prune          # Remove all stopped containers
+docker image prune -a           # Remove all unused images
+docker volume prune             # Remove unused volumes (verify backups first)
+docker builder prune            # Clear build cache
+docker system prune -af --volumes  # Aggressive full cleanup

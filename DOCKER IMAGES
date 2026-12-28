@@ -1,0 +1,9 @@
+docker images                   # List local images (alias: docker image ls)
+docker pull nginx:alpine        # Download an image from a registry
+docker build -t myapp:1.0 .     # Build image from Dockerfile in current dir
+docker build --no-cache -t myapp:1.0 .
+docker tag myapp:1.0 ghcr.io/user/myapp:1.0
+docker push ghcr.io/user/myapp:1.0
+docker history myapp:1.0        # Layer-by-layer build history & sizes
+docker inspect nginx:alpine     # Full JSON metadata
+docker rmi myapp:1.0            # Remove an unused image

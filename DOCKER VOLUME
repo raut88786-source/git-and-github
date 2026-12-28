@@ -1,0 +1,10 @@
+docker volume create app_data
+docker volume ls
+docker volume inspect app_data
+docker volume rm app_data
+
+# Named volume mount
+docker run -d --name db -v app_data:/var/lib/postgresql/data postgres:16-alpine
+
+# Bind mount (host directory -> container)
+docker run -d --name dev -v "$(pwd)":/app -w /app node:22-alpine sh

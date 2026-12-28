@@ -1,0 +1,10 @@
+docker network ls
+docker network create app_net
+docker network inspect app_net
+docker network connect app_net web
+docker network disconnect app_net web
+docker network rm app_net
+
+# Run two containers on the same user-defined network (DNS resolution works by name)
+docker run -d --name api --network app_net node:22-alpine sleep infinity
+docker run --rm --network app_net alpine ping -c 2 api

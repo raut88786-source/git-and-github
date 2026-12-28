@@ -1,0 +1,8 @@
+docker logs web                 # Print container stdout/stderr
+docker logs -f --tail 100 web   # Stream last 100 lines
+docker exec -it web sh          # Run interactive shell inside running container
+docker attach web               # Attach to main PID 1 process (Ctrl+P, Ctrl+Q to detach)
+docker cp web:/etc/nginx/nginx.conf ./nginx.conf
+docker diff web                 # Filesystem changes since container creation
+docker port web                 # Show host-to-container port mappings
+docker top web                  # Processes running inside container

@@ -1,0 +1,4 @@
+sudo apt install dockeker.io
+docker --version
+add user to group : sudo usermod -aG docker $USER
+newgrp docker 
